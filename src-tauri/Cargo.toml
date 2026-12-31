@@ -1,6 +1,6 @@
 [package]
 name = "aegis-vaultgrid"
-version = "1.4"
+version = "1.5"
 description = "Aegis CS2 cross-market terminal"
 authors = ["solderdatabraid29"]
 edition = "2021"
