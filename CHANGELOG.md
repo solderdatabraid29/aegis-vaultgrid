@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.6 — 02 January 2027
+
+A maintenance release.
+
+### Fixes
+
+- Grid aggregates by stash tab
+- Export keeps numeric columns
+
 ## 1.5 — 31 December 2026
 
 A maintenance release.
